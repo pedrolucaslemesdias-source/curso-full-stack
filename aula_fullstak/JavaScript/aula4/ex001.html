@@ -37,13 +37,12 @@
      </div>
      <script>
         /*
-         window.alert("Minha primeira Mensagem") //   botão com o botão de Ok
+        window.alert("Minha primeira Mensagem") //   botão com o botão de Ok
         window.confirm("Ta gostando de Js ?") // Janela com  botão de ok e cancelar
          window.prompt("Qual é o seu nome ?")// Vai perguntar o nome
          */
-      
-         var n1  = Number.parseInt(window.prompt("Digite o primeiro numero")) // Number.parseInt converte o dado para numero inteiro. E com Float passa para decimal. Number.n deixa o js escolher qual tipo  vai ser 
-         var n2 =  Number.parseInt(window.prompt("Digite o segundo numero"))
+         var n1  = Number(window.prompt("Digite o primeiro numero")) // Number.parseInt converte o dado para numero inteiro. E com Float passa para decimal. Number.n deixa o js escolher qual tipo  vai ser 
+         var n2 =  Number(window.prompt("Digite o segundo numero"))
          var  soma = n1 + n2
          window.alert("A soma dos valores é:" + soma)
 

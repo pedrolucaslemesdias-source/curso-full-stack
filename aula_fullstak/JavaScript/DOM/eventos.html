@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos DOM</title>
+</head>
+<body>
+  <style>
+   div#event{
+     width: 200px;
+     height: 200px;
+     border: solid 1px;
+     text-align: center;
+     line-height: 200px;
+    background-color: rgb(33, 203, 255);
+    border-radius: 1rem;
+    border-color: #1fcbff;
+    font-size: 20px;
+    color: rgb(120, 13, 221);
+
+   }
+  </style>
+
+
+
+  <div id="event">
+    interaja
+  </div>
+<script>
+let event = document.getElementById('event');
+
+// Quando clicar
+function clicar() {
+    event.innerText = 'Clicou';
+    event.style.color = '#1fcbff';
+    event.style.backgroundColor = '#833AB4';
+}
+
+// Quando o mouse entrar
+function entrar() {
+    event.innerText = 'Entrou';
+}
+
+// Quando o mouse sair
+function saiu() {
+    event.innerText = 'Saiu';
+}
+
+// Configurando os eventos
+event.addEventListener('click', clicar);
+event.addEventListener('mouseenter', entrar);
+event.addEventListener('mouseout', saiu);
+</script>
+</body>
+</html>

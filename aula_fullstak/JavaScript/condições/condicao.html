@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>velocidade</title>
+</head>
+<body>
+
+    <h1>Sistema de velocidade</h1>
+    <input type="number" id="velocidade">
+    <input type="button" value="calcular velocidade" onclick="medir()">
+    <div id="res"></div>
+    <script>
+   function medir(){
+    var vel = document.getElementById('velocidade')
+    var rs = document.getElementById('res')
+    var v = Number(vel.value)
+    rs.innerText = ` a sua velocidade é ${v} km/h`
+    if(v <= 60){
+        rs.innerText = "velocidade segura"
+    }
+ else if(v >=  90){
+    rs.innerText = "velocidade acima do limite"
+ }
+   }
+    </script>
+</body>
+</html>

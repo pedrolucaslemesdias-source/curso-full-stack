@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="calc.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Calculadora com js</title>
+  </head>
+  <body>
+    <h1>Calculadora DOM</h1>
+  <main class="main">
+   <input type="number" id="num1">
+   <span id="operando"></span>
+   <input type="number" id="num2">
+   <input type="button" value="+" onclick="operando('+')" >                           <!--A primeira parte temos tags input com atributos  de tipo  button e number  junto com atributos de eventos -->  
+   <input type="button" value="-" onclick="operando('-')">
+   <input type="button" value="x" onclick="operando('x')">
+   <input type="button" value="/" onclick="operando('/')">
+   
+ <div id="resut"></div>
+ </main>
+ <script>
+ function operando(sinal){
+  var operando = document.getElementById('operando')
+  operando.innerHTML = sinal
+  var n1 = document.getElementById('num1')
+  var n2 = document.getElementById('num2')
+  var cn1 = Number(n1.value)
+  var cn2 = Number(n2.value)
+  var resut = document.getElementById('resut')
+  if(sinal === "+"){
+     resut.innerHTML = cn1 + cn2
+  }
+  else if(sinal === "-"){
+      resut.innerHTML = cn1 - cn2
+  }
+    else if(sinal === "x"){
+      resut.innerHTML = cn1  * cn2
+  }
+      else if(sinal === "/"){
+      resut.innerHTML = cn1  / cn2
+  }
+ }
+ 
+ </script>
+  </body>
+</html>
